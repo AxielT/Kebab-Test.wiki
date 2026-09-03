@@ -6,7 +6,7 @@
 
 [NAT 3 Bizarre Fix](https://www.nexusmods.com/skyrimspecialedition/mods/105036)
 
-[ENB Extender](https://www.nexusmods.com/skyrimspecialedition/mods/99406)
+[ENB Extender and Helper](https://www.nexusmods.com/skyrimspecialedition/mods/99406)
 
 [Lux](https://www.nexusmods.com/skyrimspecialedition/mods/43158)
 
